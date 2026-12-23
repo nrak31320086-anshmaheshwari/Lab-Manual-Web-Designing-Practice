@@ -1,2 +1,2 @@
-# Lab-Manual-Web-Designing
+# Lab-Manual-Web-Designing Practice
 Lab Experiments
